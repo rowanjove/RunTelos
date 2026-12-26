@@ -12,6 +12,7 @@ jobs:
     uses: rowanjove/.github/.github/workflows/rust-ci.yml@main
     with:
       working-directory: src-tauri
+      all-features: false
 
   node:
     uses: rowanjove/.github/.github/workflows/node-ci.yml@main
