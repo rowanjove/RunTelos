@@ -8,6 +8,18 @@ on:
   workflow_dispatch:
 
 jobs:
+  windows-dependency-scope:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Keep affected GTK libraries out of the Windows build
+        shell: pwsh
+        run: |
+          $tree = cargo tree --locked --manifest-path src-tauri/Cargo.toml --target x86_64-pc-windows-msvc --prefix none
+          if ($LASTEXITCODE -ne 0) { throw "Cannot resolve Windows dependencies" }
+          if ($tree -match '^glib v0\.(15|16|17|18|19)\.') { throw "Reassess GHSA-wrw7-89jp-8q8g" }
+
   rust:
     uses: rowanjove/.github/.github/workflows/rust-ci.yml@main
     with:
