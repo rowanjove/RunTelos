@@ -19,9 +19,9 @@ There is no installer. Download the single executable and run it; your tasks and
 
 ## Download
 
-Current version: `0.9.1`
+Current version: `0.9.2`
 
-- [Download RunTelos-0.9.1-portable.exe](https://github.com/rowanjove/RunTelos/releases/download/v0.9.1/RunTelos-0.9.1-portable.exe)
+- [Download RunTelos-0.9.2-portable.exe](https://github.com/rowanjove/RunTelos/releases/download/v0.9.2/RunTelos-0.9.2-portable.exe)
 - [Check the SHA-256 digest](./SHA256SUMS.txt)
 - Requirements: Windows 10/11 x64 with Microsoft Edge WebView2 Runtime
 

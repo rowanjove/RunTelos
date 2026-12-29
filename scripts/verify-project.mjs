@@ -59,7 +59,7 @@ const requiredFiles = [
   'app-icon.png',
   'docs/screenshots/runtelos-0.9.1-main.png',
   'docs/screenshots/runtelos-0.9.1-settings.png',
-  'docs/release-notes-v0.9.1.md',
+  `docs/release-notes-v${expectedVersion}.md`,
   'scripts/package-portable.ps1',
   'scripts/build-portable.ps1',
   'scripts/verify-release-binary.ps1',

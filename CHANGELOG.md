@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.2 — 2026-12-29
+
+- Update Rust serialization dependencies and the Vite/Vitest toolchain.
+- Keep the npm lockfile reproducible across platforms and check Windows GTK dependency scope.
+
 ## 0.9.1 — 2026-09-02
 
 ### 修复

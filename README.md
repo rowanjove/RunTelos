@@ -19,9 +19,9 @@ RunTelos 是一个面向 Windows 的本地任务启动器。它把常用脚本�
 
 ## 下载
 
-当前版本：`0.9.1`
+当前版本：`0.9.2`
 
-- [下载 RunTelos-0.9.1-portable.exe](https://github.com/rowanjove/RunTelos/releases/download/v0.9.1/RunTelos-0.9.1-portable.exe)
+- [下载 RunTelos-0.9.2-portable.exe](https://github.com/rowanjove/RunTelos/releases/download/v0.9.2/RunTelos-0.9.2-portable.exe)
 - [查看 SHA-256 校验值](./SHA256SUMS.txt)
 - 系统要求：Windows 10/11 x64，系统中需有 Microsoft Edge WebView2 Runtime
 
